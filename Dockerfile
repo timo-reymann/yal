@@ -14,7 +14,7 @@ RUN if [[ "$(arch)" == "x86_64" ]]; then \
     chmod +x /bin/yal && \
     chown 65532:65532 /bin/yal
 
-FROM timoreymann/ubuntu-runtime:26.24
+FROM gcr.io/distroless/static-debian13:nonroot
 LABEL org.opencontainers.image.title="yal" \
       org.opencontainers.image.description="A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use." \
       org.opencontainers.image.ref.name="main" \
@@ -33,6 +33,7 @@ ENV YAL_PORT=2024 \
     YAL_CONFIG_FOLDER=/app/config \
     YAL_IMAGES_FOLDER=/app/images
 
+USER nonroot
 WORKDIR /app
 COPY --from=bin /bin/yal .
 COPY --from=fs / ./
