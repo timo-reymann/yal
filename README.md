@@ -18,9 +18,7 @@ yal - Yet Another Landingpage
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_yal&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_yal)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_yal&metric=bugs)](https://sonarcloud.io/summary/new_code?id=timo-reymann_yal)
 
-<p align="center">
 A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use.
-</p>
 
 ## Background
 
