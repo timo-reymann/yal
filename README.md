@@ -1,5 +1,10 @@
 yal - Yet Another Landingpage
 ===
+
+<p align="center">
+	<img width="400" src=".github/images/cover.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/yal)](https://github.com/timo-reymann/yal/blob/main/LICENSE)
 [![DockerHub Pulls](https://img.shields.io/docker/pulls/timoreymann/yal)](https://hub.docker.com/r/timoreymann/yal)
@@ -14,9 +19,7 @@ yal - Yet Another Landingpage
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_yal&metric=bugs)](https://sonarcloud.io/summary/new_code?id=timo-reymann_yal)
 
 <p align="center">
-	<img width="400" src=".github/images/cover.png">
-    <br />
-    A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use.
+A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use.
 </p>
 
 ## Background
