@@ -1,5 +1,11 @@
 yal - Yet Another Landingpage
 ===
+
+<p align="center">
+	<img width="400" src=".github/images/cover.png">
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/yal)](https://github.com/timo-reymann/yal/blob/main/LICENSE)
 [![DockerHub Pulls](https://img.shields.io/docker/pulls/timoreymann/yal)](https://hub.docker.com/r/timoreymann/yal)
 [![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/timo-reymann/yal/total)](https://github.com/timo-reymann/yal/releases)
@@ -12,33 +18,25 @@ yal - Yet Another Landingpage
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_yal&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_yal)
 [![Bugs](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_yal&metric=bugs)](https://sonarcloud.io/summary/new_code?id=timo-reymann_yal)
 
-<p align="center">
-	<img width="400" src=".github/images/cover.png">
-    <br />
-    A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use.
-</p>
+A simple link hub, to display and search links. Allows easy branding, runs with the least privileges and is simple to use.
 
-## Demo
+## Background
 
-[Click here](https://timo-reymann.github.io/yal/)
+There are a tons of landing pages out there, each has a unique set of features.
 
-## Features
+Some simply provide a lot of stuff that are not necessary for a simple link hub. Others look too cluttered or are not
+intuitive to use.
 
-- statically generated site
-- single static-compiled go binary
-- runs as non-root by default
-- integrate any search engine
-- simple and intuitive design
-- integrated search
-- inlines external images on start up
-- dependency free
-- fully accessible for blind people & screen reader users
+This project aims to fill the gap and provide a link hub with search that is easy to brand and use. Nothing more or
+less.
 
-## Requirements
+## Install
+
+### Requirements
 
 - any container platform or supported base system
 
-## Installation
+
 
 ### Run server as container
 
@@ -136,6 +134,22 @@ build-page:
       - templated.html
 ```
 
+## Demo
+
+[Click here](https://timo-reymann.github.io/yal/)
+
+## Features
+
+- statically generated site
+- single static-compiled go binary
+- runs as non-root by default
+- integrate any search engine
+- simple and intuitive design
+- integrated search
+- inlines external images on start up
+- dependency free
+- fully accessible for blind people & screen reader users
+
 ## Configuration
 
 THe container comes with some demo data by default, while the CLI will fail with an error when you attempt to render the
@@ -196,28 +210,6 @@ Configures the links to display.
 ]
 ```
 
-## Motivation
-
-There are a tons of landing pages out there, each has a unique set of features.
-
-Some simply provide a lot of stuff that are not necessary for a simple link hub. Others look too cluttered or are not
-intuitive to use.
-
-This project aims to fill the gap and provide a link hub with search that is easy to brand and use. Nothing more or
-less.
-
-## Contributing
-
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
-
 ## Development
 
 ### Requirements
@@ -245,3 +237,18 @@ make build
 - [jump](https://github.com/daledavies/jump) - if you want more whitespace and hidden functionality by default
 - [homepage](https://github.com/gethomepage/homepage) - if you want to utilize all the space completely and need widgets
 - [homer](https://github.com/bastienwirtz/homer) - for a bit more bloated UI
+
+## Contributing
+
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
